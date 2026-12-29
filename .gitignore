@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Tools
+.ruff_cache/
+.pytest_cache/
