@@ -1,8 +1,9 @@
-from brain_games.games.even import play
+from brain_games.engine import play
+from brain_games.games import even
 
 
 def main() -> None:
-    play()
+    play(even)
 
 
 if __name__ == "__main__":
