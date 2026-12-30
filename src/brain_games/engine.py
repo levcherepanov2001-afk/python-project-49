@@ -2,6 +2,7 @@ import prompt
 
 MAX_ROUNDS = 3
 
+
 def play(game) -> None:
     print("Welcome to the Brain Games!")
     user_name = prompt.string("May I have your name? ")
